@@ -7,8 +7,8 @@ Magyar nyelvű terminálprogram. Minden indításkor lekéri a Microsoft, az Eri
 Python 3, Git és internetkapcsolat szükséges. A program kizárólag a Python beépített könyvtárait használja.
 
 ```bash
-git clone https://github.com/ezolkov/napi-osszefoglalo.git
-cd napi-osszefoglalo
+git clone https://github.com/ezolkov/napiszoveg.git
+cd napiszoveg
 python3 reszvenyek.py
 ```
 
